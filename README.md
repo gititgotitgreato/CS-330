@@ -1,1 +1,7 @@
 # CS-330
+
+Owen Merchant
+
+June 18, 2026
+
+This project has proven that my approach of dividing my work into smaller tasks that add up to a larger one works very well. When I started my scene, the prospect of making such a detailed scene with shading and making basic shapes into detailed models seemed daunting, but breaking the whole thing into steps, first modeling, then applying textures, then applying shading, really made it feel easier. In truth, the way SNHU set up the class made me realize this to the degree that it is, because each week in the class a different step in the OpenGL development process was explored, so the scene was created in six iterations. These gave me an opportunity to think over time, so I can come up with solutions to problems that were persisting, such as camera issues in the later weeks, and to come up with new ideas for the scene, like having a spotlight on the fallen pawn. In addition to 3D modeling skills and a much greater understanding of light, this project has given me a true understanding of how important breaking down tasks are, and while the first two skills may come in handy if I ever work in game design or with 3D software another way, any program I make has a specific set of steps that need to be taken before I'm finished with making the program, so knowing how to balance those is crucial to my success, both at SNHU and later in my career.  
